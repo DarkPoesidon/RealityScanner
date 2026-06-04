@@ -1,0 +1,9 @@
+{
+  "name": "RealiTLScanner",
+  "short_name": "RealiTL",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef2f1",
+  "theme_color": "#0f766e",
+  "description": "Professional TLS scanner control panel"
+}

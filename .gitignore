@@ -1,0 +1,19 @@
+Country.mmdb
+RealiTLScanner
+RealiTLScanner.exe
+.idea
+
+# All CSV and TXT files
+*.csv
+*.txt
+*.exe
+*.exe~
+*.csv
+dist/
+dist*/
+*.zip
+*.cab
+*.ddf
+*.log
+*.err
+Country.mmdb
